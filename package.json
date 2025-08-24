@@ -1,0 +1,78 @@
+{
+  "name": "artytext",
+  "version": "1.0.0",
+  "description": "A comprehensive utility library for text manipulation, slug generation, password generation, case conversion, and more. Works with both TypeScript and JavaScript.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "type-check": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm run test",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "example": "npm run build && node examples/basic-usage.js"
+  },
+  "keywords": [
+    "text",
+    "utility",
+    "slug",
+    "password",
+    "random",
+    "case",
+    "string",
+    "manipulation",
+    "typescript",
+    "javascript"
+  ],
+  "author": "Sanjay Sokal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SanjaySokal/artytext.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SanjaySokal/artytext/issues"
+  },
+  "homepage": "https://github.com/SanjaySokal/artytext#readme",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.0.0",
+    "@types/jest": "^29.5.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.5.0",
+    "rollup": "^2.79.1",
+    "rollup-plugin-dts": "^4.2.3",
+    "rollup-plugin-terser": "^7.0.0",
+    "ts-jest": "^29.1.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.2",
+    "vitepress": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
